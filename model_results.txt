@@ -1,0 +1,7 @@
+Random Forest Results
+=====================
+RMSE:     17.1946
+R2 Score: 0.2844
+
+Training samples: 331288
+Test samples:     82823
