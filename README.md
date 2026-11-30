@@ -53,15 +53,18 @@ python project_start.py
 
 ## Methodology
  
-1. Data Loading & Preparation — Load CSV, parse datetime index, handle missing values using time-based interpolation
+1. Data Loading & Preparation — Load CSV file, parse datetime column and set as index, handle missing values using time-based interpolation
 ​
-2. Exploratory Data Analysis — Monthly average trends for NO₂ and air temperature visualised
+2. Exploratory Data Analysis — Visualise monthly average trends for NO₂ concentrations and air temperature
 ​
-3. Feature Engineering — Time features extracted: hour, month, day of week
+3. Feature Engineering — Extract time-based features: hour, month, and day of week
 ​
-4. Model Training — Random Forest Regressor (100 trees), 80/20 train-test split
+4. Data Splitting — Split data into 80% training and 20% test sets
 ​
-5. Evaluation — Root Mean Squared Error (RMSE) and Coefficient of Determination (R²)
+5. Model Training — Train Random Forest Regressor with 100 decision trees
+​
+6. Model Evaluation — Assess performance using Root Mean Squared Error (RMSE) and Coefficient of Determination (R²)
+ 
 
 ## Model Performance
 
