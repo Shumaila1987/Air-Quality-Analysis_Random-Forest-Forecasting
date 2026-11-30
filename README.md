@@ -23,6 +23,7 @@ This project analyses air quality data from Birmingham A4540 Roadside monitoring
 ## Project Structure
 
 AirQuality_project/
+│
 ├── Birmingham_Air_Quality_Clean.csv    ← Raw dataset (download from Kaggle)
 ├── project_start.py                     ← Complete Python code
 ├── no2_levels.png                       ← NO₂ time-series plot
